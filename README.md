@@ -2,9 +2,9 @@
 
 A central place to find applications and keep track of routine maintenance.
 
-## Edition 1
+## Edition 2
 
-Application directory · Page navigation · Maintenance calendar · Storage health · Backup tools · Application startup · Destination names
+Application directory
 
 ## Features
 

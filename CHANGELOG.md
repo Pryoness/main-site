@@ -1,5 +1,11 @@
 # Editions
 
+## Main Site · Edition 2
+
+Updated features
+
+- **Application directory** — Groups applications in a dashboard so visitors can find the tools they need.
+
 ## Main Site · Edition 1
 
 Included features
