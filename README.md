@@ -2,7 +2,7 @@
 
 A central place to find applications and keep track of routine maintenance.
 
-## Edition 2
+## Edition 3
 
 Application directory
 
