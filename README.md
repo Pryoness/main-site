@@ -2,9 +2,9 @@
 
 A central place to find applications and keep track of routine maintenance.
 
-## Edition 5
+## Edition 6
 
-Application directory
+Storage health
 
 ## Features
 
@@ -22,7 +22,7 @@ Shows upcoming updates and offers a choice of when they should take place.
 
 ### Storage health
 
-Highlights signs of trouble with storage so problems are easier to spot.
+Restores the storage dashboard from verified shared components and keeps its monitoring checks independent.
 
 ### Backup tools
 

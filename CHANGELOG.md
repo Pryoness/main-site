@@ -1,5 +1,11 @@
 # Editions
 
+## Main Site · Edition 6
+
+Updated features
+
+- **Storage health** — Restores the storage dashboard from verified shared components and keeps its monitoring checks independent.
+
 ## Main Site · Edition 5
 
 Updated features

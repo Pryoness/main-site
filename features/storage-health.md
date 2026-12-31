@@ -1,5 +1,5 @@
 # Storage health
 
-Highlights signs of trouble with storage so problems are easier to spot.
+Restores the storage dashboard from verified shared components and keeps its monitoring checks independent.
 
-Last updated in edition 1.
+Last updated in edition 6.
