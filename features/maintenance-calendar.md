@@ -2,4 +2,4 @@
 
 Shows upcoming updates and offers a choice of when they should take place.
 
-Last updated in edition 1.
+Last updated in edition 7.

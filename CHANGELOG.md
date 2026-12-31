@@ -1,5 +1,13 @@
 # Editions
 
+## Main Site · Edition 7
+
+Updated features
+
+- **Maintenance calendar** — Shows upcoming updates and offers a choice of when they should take place.
+- **Storage health** — Restores the storage dashboard from verified shared components and keeps its monitoring checks independent.
+- **Backup tools** — Preserves copies of important application settings for later recovery.
+
 ## Main Site · Edition 6
 
 Updated features
