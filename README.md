@@ -2,9 +2,9 @@
 
 A central place to find applications and keep track of routine maintenance.
 
-## Edition 7
+## Edition 8
 
-Maintenance calendar · Storage health · Backup tools
+Storage health
 
 ## Features
 
