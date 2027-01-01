@@ -1,5 +1,12 @@
 # Editions
 
+## Main Site · Edition 9
+
+Updated features
+
+- **Application directory** — Groups applications in a dashboard so visitors can find the tools they need.
+- **Storage health** — Restores the storage dashboard from verified shared components and keeps its monitoring checks independent.
+
 ## Main Site · Edition 8
 
 Updated features
