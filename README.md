@@ -2,9 +2,9 @@
 
 A central place to find applications and keep track of routine maintenance.
 
-## Edition 10
+## Edition 11
 
-Maintenance calendar
+Application startup
 
 ## Features
 
