@@ -1,5 +1,11 @@
 # Editions
 
+## Main Site · Edition 10
+
+Updated features
+
+- **Maintenance calendar** — Shows upcoming updates and offers a choice of when they should take place.
+
 ## Main Site · Edition 9
 
 Updated features

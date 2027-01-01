@@ -2,9 +2,9 @@
 
 A central place to find applications and keep track of routine maintenance.
 
-## Edition 9
+## Edition 10
 
-Application directory · Storage health
+Maintenance calendar
 
 ## Features
 
