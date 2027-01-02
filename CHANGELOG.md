@@ -1,5 +1,11 @@
 # Editions
 
+## Main Site · Edition 12
+
+Updated features
+
+- **Application startup** — Helps applications open with the resources they need.
+
 ## Main Site · Edition 11
 
 Updated features
